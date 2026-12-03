@@ -1,18 +1,23 @@
 import os
 
-TEXT = """One Pound, One Perfect Banana Cake
-Ingredients: 1 lb/454 g each: flour; soft butter; sugar; eggs (454 g shelled, ~8); very ripe bananas, peeled.
-1. Heat oven 175°C/350°F; line 9-inch/23 cm loaf tin with parchment.
-2. Beat butter+sugar 3 minutes until pale, fluffy.
-3. Add eggs one at a time, beating well.
-4. Mash bananas smooth; stir in.
-5. Fold in flour just until no dry streaks remain.
-6. Pour into tin; bake 55-65 minutes until skewer is clean. Cool 10 minutes; turn out.
-Dense yet tender, moist crumb; browned butter, ripe banana aroma; clear banana taste.
-Variations (same 5 lb base): A) Stir cocoa into 1/3 batter; swirl for marble. B) Reserve slices from the bananas to top for caramelised coins.
-Tips: 1) Moist: bananas must be black-speckled, fragrant; underripe = dry, bland. 2) Even rise: cream butter+sugar pale; add eggs singly so batter won't split; lift is creaming+eggs, not baking powder. 3) Banana flavour: mash to puree; fold flour gently; overmixing dulls flavour.
-"""
+TEXT = """Perfect Banana Pound Cake
+Ingredients: 1 lb (454 g) plain flour, 1 lb (454 g) soft butter, 1 lb (454 g) sugar, 1 lb (454 g) eggs without shells, 1 lb (454 g) very ripe bananas.
+1. Oven 175°C/350°F. Line 9-inch (23 cm) loaf tin.
+2. Beat butter+sugar 3 min until pale, fluffy.
+3. Beat in eggs one by one.
+4. Stir in smooth-mashed bananas.
+5. Fold in flour until just mixed.
+6. Bake 55-65 min; skewer must come out clean. Cool 15 min in tin.
+Dense yet tender, moist crumb; browned-butter and ripe-banana aroma; clear banana flavour.
+Variations (5x1 lb kept): A Marbled cocoa: swirl cocoa through one-third of batter. B Banana coins: top with slices from the measured bananas; they caramelise.
+Tips: 1 Moist: use evenly black, fragrant bananas; pale fruit gives dry, bland crumb. 2 Rise: cream butter-sugar pale and add eggs one by one; trapped air lifts it, splitting sinks it. 3 Flavour: puree bananas smooth and stop mixing when flour vanishes; overmixing dulls banana and toughens crumb."""
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(TEXT)
+
+def main():
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(TEXT)
+
+
+if __name__ == "__main__":
+    main()
